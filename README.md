@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="I build things people use, then find out how they break. Abhinav K, cybersecurity student, founder and full-stack developer."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="Abhinav Koolath. I build things people use, then find out how they break."></picture>
 </p>
 
 <p align="center">
@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-1-dark.svg"><img src="assets/now-1-light.svg" width="410" alt="Founder: MyGymPanel. Gym management for web and Android"></picture></a>
-  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-2-dark.svg"><img src="assets/now-2-light.svg" width="410" alt="Co-founder: Creovate Technologies. Software company, being incorporated"></picture></a>
+  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-1-dark.svg"><img src="assets/now-1-light.svg" width="410" alt="Founder: Creovate Technologies LLP. Apps and websites for businesses"></picture></a>
+  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-2-dark.svg"><img src="assets/now-2-light.svg" width="410" alt="A Creovate product: MyGymPanel. Gym management for web and Android"></picture></a>
   <a href="https://cystar.iitm.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-3-dark.svg"><img src="assets/now-3-light.svg" width="410" alt="Cybersecurity intern: CyStar, IIT Madras. Cybersecurity research centre"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-4-dark.svg"><img src="assets/now-4-light.svg" width="410" alt="Final year, 8.42 CGPA: B.Tech Cybersecurity. Honours in Mobile Application Security"></picture>
 </p>
@@ -29,8 +29,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mygympanel-dark.svg"><img src="assets/mygympanel-light.svg" width="410" alt="MyGymPanel runs a whole gym: members, payments, attendance and workouts. Opens mygympanel.com."></picture></a>
-  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/creovate-dark.svg"><img src="assets/creovate-light.svg" width="410" alt="Creovate, our software company. We build apps and websites for businesses. Opens creovate.tech."></picture></a>
+  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/creovate-dark.svg"><img src="assets/creovate-light.svg" width="410" alt="Creovate, my software company. We build apps and websites for businesses. Opens creovate.tech."></picture></a>
+  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mygympanel-dark.svg"><img src="assets/mygympanel-light.svg" width="410" alt="MyGymPanel, a Creovate product, runs a whole gym: members, payments, attendance and workouts. Opens mygympanel.com."></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pocketpen-dark.svg"><img src="assets/pocketpen-light.svg" width="410" alt="PocketPen, a Raspberry Pi tool for security testing and working with IoT devices."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ktuone-dark.svg"><img src="assets/ktuone-light.svg" width="410" alt="KTU One, an Android study app for KTU students with an AI tutor built in."></picture>
 </p>
