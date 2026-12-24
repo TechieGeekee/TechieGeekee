@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-1-dark.svg"><img src="assets/now-1-light.svg" width="410" alt="Founder: Creovate Technologies LLP. Apps and websites for businesses"></picture></a>
+  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-1-dark.svg"><img src="assets/now-1-light.svg" width="410" alt="Founder &amp; CEO: Creovate Technologies LLP. Apps and websites for businesses"></picture></a>
   <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-2-dark.svg"><img src="assets/now-2-light.svg" width="410" alt="A Creovate product: MyGymPanel. Gym management for web and Android"></picture></a>
   <a href="https://cystar.iitm.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-3-dark.svg"><img src="assets/now-3-light.svg" width="410" alt="Cybersecurity intern: CyStar, IIT Madras. Cybersecurity research centre"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-4-dark.svg"><img src="assets/now-4-light.svg" width="410" alt="Final year, 8.42 CGPA: B.Tech Cybersecurity. Honours in Mobile Application Security"></picture>
