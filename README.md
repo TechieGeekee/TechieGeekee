@@ -9,28 +9,63 @@
   </picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/hello-dark.svg"><img align="top" src="assets/trail/hello-light.svg" width="100%" alt="Hi, I&#x27;m Abhinav. I build things people use, then find out how they break."></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/h-right-now-dark.svg"><img align="top" src="assets/trail/h-right-now-light.svg" width="100%" alt="Right Now"></picture><!--
---><a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/now-founder-dark.svg"><img align="top" src="assets/trail/now-founder-light.svg" width="100%" alt="Founder of MyGymPanel, gym management software for web and Android"></picture></a><!--
---><a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/now-cofounder-dark.svg"><img align="top" src="assets/trail/now-cofounder-light.svg" width="100%" alt="Co-founder of Creovate Technologies, now being incorporated"></picture></a><!--
---><a href="https://cystar.iitm.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/now-intern-dark.svg"><img align="top" src="assets/trail/now-intern-light.svg" width="100%" alt="Cybersecurity intern at CyStar, IIT Madras"></picture></a><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/now-student-dark.svg"><img align="top" src="assets/trail/now-student-light.svg" width="100%" alt="Final-year B.Tech Cybersecurity student, 8.42 CGPA, with Honours in Mobile Application Security"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/h-products-dark.svg"><img align="top" src="assets/trail/h-products-light.svg" width="100%" alt="Products. The code for these isn&#x27;t public."></picture><!--
---><a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/p-mygympanel-dark.svg"><img align="top" src="assets/trail/p-mygympanel-light.svg" width="100%" alt="MyGymPanel runs a whole gym: members, payments, attendance and workouts. Opens mygympanel.com."></picture></a><!--
---><a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/p-creovate-dark.svg"><img align="top" src="assets/trail/p-creovate-light.svg" width="100%" alt="Creovate, our software company. We build apps and websites for businesses. Opens creovate.tech."></picture></a><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/p-pocketpen-dark.svg"><img align="top" src="assets/trail/p-pocketpen-light.svg" width="100%" alt="PocketPen, a Raspberry Pi tool for security testing and working with IoT devices."></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/p-ktuone-dark.svg"><img align="top" src="assets/trail/p-ktuone-light.svg" width="100%" alt="KTU One, an Android study app for KTU students with an AI tutor built in."></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/h-open-code-dark.svg"><img align="top" src="assets/trail/h-open-code-light.svg" width="100%" alt="Open Code. Read it, run it, break it."></picture><!--
---><a href="https://github.com/TechieGeekee/Sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/o-sentinel-dark.svg"><img align="top" src="assets/trail/o-sentinel-light.svg" width="100%" alt="Sentinel: watch attacks, scan code and spot deepfakes from one dashboard. Opens the repository."></picture></a><!--
---><a href="https://github.com/TechieGeekee/Autopause"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/o-autopause-dark.svg"><img align="top" src="assets/trail/o-autopause-light.svg" width="100%" alt="Autopause: screen time that checks in on you instead of blocking you. Opens the repository."></picture></a><!--
---><a href="https://github.com/TechieGeekee/AquaFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/o-aquaflow-dark.svg"><img align="top" src="assets/trail/o-aquaflow-light.svg" width="100%" alt="AquaFlow spots leaks in village water networks and assigns a mechanic. Opens the repository."></picture></a><!--
---><a href="https://github.com/TechieGeekee/CTFCognito"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/o-ctfcognito-dark.svg"><img align="top" src="assets/trail/o-ctfcognito-light.svg" width="100%" alt="CTFCognito: host your own Capture The Flag event without the headache. Opens the repository."></picture></a><!--
---><a href="https://github.com/TechieGeekee/AppPrivacyAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/o-appprivacy-dark.svg"><img align="top" src="assets/trail/o-appprivacy-light.svg" width="100%" alt="AppPrivacyAPI compares Android apps with known data breaches and rates the risk. Opens the repository."></picture></a><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/h-trophies-dark.svg"><img align="top" src="assets/trail/h-trophies-light.svg" width="100%" alt="Trophies"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/t-finalist-dark.svg"><img align="top" src="assets/trail/t-finalist-light.svg" width="100%" alt="Finalist, Smart India Hackathon 2025"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/t-winner-dark.svg"><img align="top" src="assets/trail/t-winner-light.svg" width="100%" alt="Winner, Build With AI"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/t-published-dark.svg"><img align="top" src="assets/trail/t-published-light.svg" width="100%" alt="Published: PocketPen, in the IJERT journal"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/t-certified-dark.svg"><img align="top" src="assets/trail/t-certified-light.svg" width="100%" alt="Certified: Google Cybersecurity Professional"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/h-toolbox-dark.svg"><img align="top" src="assets/trail/h-toolbox-light.svg" width="100%" alt="Toolbox"></picture><!--
---><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/toolbox-dark.svg"><img align="top" src="assets/trail/toolbox-light.svg" width="100%" alt="Python, TypeScript, React, Tailwind CSS, Vite, Node.js, Express, Flask, FastAPI, Kotlin, Android Studio, PostgreSQL, Firebase, Supabase, Cloudflare, Google Cloud, Vercel, Docker, Linux, Raspberry Pi, Bash, Git, GitHub Actions, GitHub. Security: threat intelligence, SIEM, mobile app security. Building: full-stack web, Android, AI. Running: cloud, DevOps, self-hosting."></picture><!--
---><a href="https://www.linkedin.com/in/abhinavkoolath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail/say-hi-dark.svg"><img align="top" src="assets/trail/say-hi-light.svg" width="100%" alt="Say hi on LinkedIn"></picture></a></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.webp"><img src="assets/intro-light.webp" width="100%" alt="I build things people use, then find out how they break. Abhinav K, cybersecurity student, founder and full-stack developer."></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.webp"><img src="assets/h-now-light.webp" width="100%" alt="Now"></picture>
+</p>
+
+<p align="center">
+  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-1-dark.webp"><img src="assets/now-1-light.webp" width="410" alt="Founder: MyGymPanel. Gym management for web and Android"></picture></a>
+  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-2-dark.webp"><img src="assets/now-2-light.webp" width="410" alt="Co-founder: Creovate Technologies. Software company, being incorporated"></picture></a>
+  <a href="https://cystar.iitm.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-3-dark.webp"><img src="assets/now-3-light.webp" width="410" alt="Cybersecurity intern: CyStar, IIT Madras. Cybersecurity research centre"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-4-dark.webp"><img src="assets/now-4-light.webp" width="410" alt="Final year, 8.42 CGPA: B.Tech Cybersecurity. Honours in Mobile Application Security"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-products-dark.webp"><img src="assets/h-products-light.webp" width="100%" alt="Products"></picture>
+</p>
+
+<p align="center">
+  <a href="https://www.mygympanel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mygympanel-dark.webp"><img src="assets/mygympanel-light.webp" width="410" alt="MyGymPanel runs a whole gym: members, payments, attendance and workouts. Opens mygympanel.com."></picture></a>
+  <a href="https://www.creovate.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/creovate-dark.webp"><img src="assets/creovate-light.webp" width="410" alt="Creovate, our software company. We build apps and websites for businesses. Opens creovate.tech."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pocketpen-dark.webp"><img src="assets/pocketpen-light.webp" width="410" alt="PocketPen, a Raspberry Pi tool for security testing and working with IoT devices."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ktuone-dark.webp"><img src="assets/ktuone-light.webp" width="410" alt="KTU One, an Android study app for KTU students with an AI tutor built in."></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-open-dark.webp"><img src="assets/h-open-light.webp" width="100%" alt="Open source"></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TechieGeekee/Sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-dark.webp"><img src="assets/sentinel-light.webp" width="410" alt="Sentinel: watch attacks, scan code and spot deepfakes from one dashboard. Opens the repository."></picture></a>
+  <a href="https://github.com/TechieGeekee/Autopause"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/autopause-dark.webp"><img src="assets/autopause-light.webp" width="410" alt="Autopause: screen time that checks in on you instead of blocking you. Opens the repository."></picture></a>
+  <a href="https://github.com/TechieGeekee/AquaFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aquaflow-dark.webp"><img src="assets/aquaflow-light.webp" width="410" alt="AquaFlow spots leaks in village water networks and assigns a mechanic. Opens the repository."></picture></a>
+  <a href="https://github.com/TechieGeekee/CTFCognito"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ctfcognito-dark.webp"><img src="assets/ctfcognito-light.webp" width="410" alt="CTFCognito: host your own Capture The Flag event without the headache. Opens the repository."></picture></a>
+  <a href="https://github.com/TechieGeekee/AppPrivacyAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/appprivacy-dark.webp"><img src="assets/appprivacy-light.webp" width="824" alt="AppPrivacyAPI checks Android apps against known data breaches and rates the risk. Opens the repository."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-recognition-dark.webp"><img src="assets/h-recognition-light.webp" width="100%" alt="Recognition"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-1-dark.webp"><img src="assets/r-1-light.webp" width="410" alt="Finalist: Smart India Hackathon. 2025"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-2-dark.webp"><img src="assets/r-2-light.webp" width="410" alt="Winner: Build With AI."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-3-dark.webp"><img src="assets/r-3-light.webp" width="410" alt="Published: IJERT journal. Paper on PocketPen"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-4-dark.webp"><img src="assets/r-4-light.webp" width="410" alt="Certified: Google Cybersecurity. Professional Certificate"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.webp"><img src="assets/h-tools-light.webp" width="100%" alt="Tools"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp"><img src="assets/tools-light.webp" width="100%" alt="Python, TypeScript, React, Tailwind CSS, Vite, Node.js, Express, Flask, FastAPI, Kotlin, Android Studio, PostgreSQL, Firebase, Supabase, Cloudflare, Google Cloud, Vercel, Docker, Linux, Raspberry Pi, Bash, Git, GitHub Actions, GitHub. Security: threat intelligence, SIEM, mobile app security. Building: full-stack web, Android, AI. Running: cloud, DevOps, self-hosting."></picture>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhinavkoolath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.webp"><img src="assets/linkedin-light.webp" width="240" alt="Say hi on LinkedIn"></picture></a>
+</p>
