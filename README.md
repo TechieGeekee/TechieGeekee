@@ -67,5 +67,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhinavkoolath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="240" alt="Say hi on LinkedIn"></picture></a>
+  <a href="https://www.linkedin.com/in/abhinavkoolath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg"><img src="assets/connect-light.svg" width="520" alt="Let’s connect. Say hi on LinkedIn."></picture></a>
 </p>
